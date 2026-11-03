@@ -1,0 +1,26 @@
+{
+  "name": "gestacao-exames-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.ts --browser-executable=/usr/bin/chromium",
+    "typecheck": "tsc --noEmit",
+    "audio": "node scripts/narration.mjs",
+    "render": "remotion render src/index.ts ExamesGestacao out/exames-37-semanas.mp4 --browser-executable=/usr/bin/chromium --concurrency=2",
+    "still": "remotion still src/index.ts ExamesGestacao out/capa.png --frame=150 --browser-executable=/usr/bin/chromium",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "remotion": "4.0.540",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "espeak-ng": "1.0.2",
+    "typescript": "5.9.3"
+  }
+}

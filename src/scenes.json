@@ -1,0 +1,62 @@
+[
+  {
+    "seconds": 4,
+    "label": "PRÉ-NATAL · RETA FINAL",
+    "title": "37 semanas",
+    "subtitle": "Entendendo os exames",
+    "number": "37",
+    "unit": "SEMANAS",
+    "items": ["Uma leitura com contexto obstétrico"],
+    "narration": "Com trinta e sete semanas, os exames precisam de avaliação obstétrica."
+  },
+  {
+    "seconds": 5,
+    "label": "01 · SANGUE E FERRO",
+    "title": "Ferro merece atenção",
+    "subtitle": "Hemoglobina sem indicação de anemia",
+    "number": "Fe",
+    "unit": "RESERVAS DE FERRO",
+    "items": ["Ferritina sugere reserva reduzida", "Discuta a conduta com o obstetra"],
+    "narration": "A hemoglobina não indica anemia, mas a ferritina sugere reserva de ferro reduzida."
+  },
+  {
+    "seconds": 4,
+    "label": "02 · OUTROS MARCADORES",
+    "title": "Resultados em contexto",
+    "subtitle": "Nas faixas apresentadas pelo laboratório",
+    "number": "✓",
+    "unit": "GLICOSE · PLAQUETAS · FÍGADO",
+    "items": ["Glicose em jejum", "Plaquetas e enzimas hepáticas"],
+    "narration": "Glicose, plaquetas e enzimas do fígado estão nas faixas apresentadas."
+  },
+  {
+    "seconds": 4,
+    "label": "03 · FUNÇÃO RENAL",
+    "title": "A gestação muda as faixas",
+    "subtitle": "Ureia e creatinina abaixo da referência adulta",
+    "number": "≈",
+    "unit": "INTERPRETAÇÃO NA GRAVIDEZ",
+    "items": ["Valores baixos podem ocorrer na gestação", "Avaliar junto à história clínica"],
+    "narration": "Ureia e creatinina baixas podem ocorrer na gravidez."
+  },
+  {
+    "seconds": 5,
+    "label": "04 · EXAME DE URINA",
+    "title": "Leveduras na urina",
+    "subtitle": "Um achado isolado não fecha diagnóstico",
+    "number": "?",
+    "unit": "CORRELACIONAR COM SINTOMAS",
+    "items": ["Não confirma infecção", "O obstetra avalia se é preciso investigar"],
+    "narration": "Leveduras na urina não confirmam infecção. Leve os resultados ao obstetra."
+  },
+  {
+    "seconds": 8,
+    "label": "QUANDO PROCURAR ATENDIMENTO",
+    "title": "Atenção aos sinais",
+    "subtitle": "Procure a maternidade imediatamente",
+    "number": "+",
+    "unit": "AVALIAÇÃO SEM DEMORA",
+    "items": ["Sangramento ou perda de líquido", "Dor de cabeça intensa", "Menos movimentos do bebê"],
+    "narration": "Sangramento, perda de líquido, dor de cabeça intensa ou menos movimentos do bebê exigem avaliação imediata."
+  }
+]
