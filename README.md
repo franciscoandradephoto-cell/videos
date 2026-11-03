@@ -1,6 +1,6 @@
 # Exames na gestação · 37 semanas
 
-Projeto Remotion em **1080 × 1920 (9:16), 30 fps, 30 segundos**, com linguagem visual médica, legendas e narração sintética local em português brasileiro. Não contém imagens do laudo, identificação da paciente nem dados cadastrais. Não há envio do conteúdo clínico a um serviço de voz.
+Projeto Remotion em **1080 × 1920 (9:16), 30 fps, 30 segundos**, com linguagem visual médica, legendas e narração neural feminina local em português brasileiro, usando **Kokoro · Dora (`pf_dora`)**. Não contém imagens do laudo, identificação da paciente nem dados cadastrais. Não há envio do conteúdo clínico a um serviço de voz.
 
 ## Vídeo pronto
 
@@ -10,11 +10,12 @@ O vídeo tem narração sintética e conteúdo educativo. Recomenda-se revisão 
 
 ## Usar no Codex
 
-Use o checkout existente `/workspace/videos`; cada tarefa já tem ambiente isolado, sem necessidade de criar worktree. Requisitos: Node.js 22 ou 24, npm, FFmpeg/ffprobe e Chromium. Não são necessárias chaves de API.
+Use o checkout existente `/workspace/videos`; cada tarefa já tem ambiente isolado, sem necessidade de criar worktree. Requisitos: Node.js 22 ou 24, npm, Python 3.12 com venv, FFmpeg/ffprobe e Chromium. Não são necessárias chaves de API.
 
 ```bash
 cd /workspace/videos
 npm ci
+npm run setup:voice
 npm run audio
 npm run typecheck
 npm run render
@@ -27,10 +28,12 @@ O vídeo fica em `out/exames-37-semanas.mp4`. Para abrir a edição: `npm run de
 
 - `src/scenes.json`: textos visuais, roteiro e duração de cada cena. A soma precisa ser 30 segundos.
 - `src/video.tsx`: cores, tipografia, animações e legendas.
-- `scripts/narration.mjs`: gera WAVs e legendas SRT a partir do mesmo roteiro, ajustando cada fala à sua cena.
+- `scripts/narration.mjs` e `scripts/neural-voice.py`: geram WAVs e legendas SRT a partir do mesmo roteiro, ajustando cada fala à sua cena.
 - `public/audio/`: áudio sintético já gerado; pode ser substituído por gravação profissional em pt-BR, respeitando a duração de cada cena e os nomes dos arquivos.
 
-A voz eSpeak é funcional, com timbre robótico. Para uma apresentação mais natural, grave o roteiro de `docs/roteiro.md` e substitua os WAVs. Não acelere excessivamente uma gravação humana para encaixá-la: encurte o texto ou ajuste a distribuição dos 30 segundos.
+A voz neural **Dora** é feminina, brasileira e gerada localmente. `npm run setup:voice` baixa aproximadamente 334 MiB do modelo pelo GitHub e instala o runtime Python em `.cache/tts/venv`. O modelo e o ambiente Python ficam fora do Git. Não é necessário repetir a preparação quando o cache já está disponível; os WAVs prontos também estão versionados. A licença do modelo é Apache-2.0; veja `docs/voz.md`.
+
+Para substituir apenas o áudio de um MP4 já renderizado: `npm run audio && npm run remux:audio && npm run verify`. Isso preserva os frames existentes. Após mudanças visuais ou no roteiro exibido, faça uma renderização completa com `npm run render`.
 
 ## Cuidado clínico e privacidade
 

@@ -1,6 +1,6 @@
 # Roteiro · 30 segundos
 
-Narração em português brasileiro. Voz sintética local (eSpeak-NG, pt-br).
+Narração em português brasileiro. Voz neural feminina local: Kokoro pf_dora (Dora).
 
 ## 00:00:00,000–00:00:04,000 · 37 semanas
 
